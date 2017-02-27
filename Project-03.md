@@ -2,7 +2,7 @@ Dragons & Dungeons
 
 by Colleen, Darwin, Dan, & Connor.
 
-Casually walking, something catches your attention -- somehow manage to end up on an island ..
+Casually walking, something falls on you and knocks you unconscious -- somehow manage to end up on an island ..
 
 objectives -- i.e some outcome -- you have to do something to adapt so outcome doesn't affect the main character. (basically staying alive)
 
